@@ -39,7 +39,9 @@ html {
 }
 
 body {
-    font-family: "Vollkorn", Palatino, Times;
+    /* 英文用 Comic Sans MS；它不含中文字形，中文自动回退到楷体 */
+    font-family: "Comic Sans MS", "KaiTi", "楷体", "STKaiti", cursive;
+    /* 原字体: "Vollkorn", Palatino, Times; */
     /* font-family: 'Source Han SerifCN', Georgia, Times, 'SimSun', serif!important; */
     color: var(--mid-13);
     -webkit-font-smoothing: antialiased;
@@ -794,7 +796,8 @@ footer {
     body {
         /* font-family: 'Source Han SerifCN', Georgia, Times, 'SimSun', serif!important; */
         /* font-size: 16px!important; */
-        font-family: Times, 'SimSun', serif!important;
+        font-family: "Comic Sans MS", "KaiTi", "楷体", "STKaiti", cursive!important;
+        /* 原字体: Times, 'SimSun', serif!important; */
         color: #000000!important;
     }
     p {
